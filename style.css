@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+#value {
+  font-size: 5rem;
+  font-weight: bold;
+  margin: 1rem 0;
+}
+
+.btn {
+  padding: 10px 20px;
+  font-size: 1rem;
+  margin: 5px;
+  cursor: pointer;
+  border: 1px solid #333;
+  background: white;
+  border-radius: 5px;
+  transition: 0.2s;
+}
+
+
+.red {
+  color: red;
+}
+.green {
+  color: green;
+}
+.black {
+  color: #222;
+}
